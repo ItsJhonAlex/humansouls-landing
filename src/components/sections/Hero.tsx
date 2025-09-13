@@ -8,22 +8,15 @@ import { motion } from "motion/react"
 
 const Hero = () => {
   return (
-    <section id="hero" className="relative min-h-[80vh] sm:min-h-screen flex items-center justify-center px-4 overflow-hidden" style={{
-      background: `url(${bgImage})`,
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-      backgroundRepeat: 'no-repeat'
-    }}>
-      <div className="absolute inset-0" style={{
-        background: 'linear-gradient(135deg, #1F42C4 0%, #0da5ff 25%, #8D56FF 50%, #40DBB7 80%)',
-        opacity: 0.85
-         }}>
-      </div>
+    <section id="hero" className="relative min-h-[80vh] sm:min-h-screen flex items-center justify-center px-4 overflow-hidden pt-16">
+      {/* Fondo degradado azul-púrpura */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500 via-purple-600 to-teal-500"></div>
       
-      <div className="absolute inset-0 opacity-20"></div>
-      
-      {/* Sistema de Partículas de Estrellas */}
-      <StarParticles density="light" color="white" />
+      {/* Elementos decorativos flotantes */}
+      <div className="absolute top-20 left-10 w-6 h-6 bg-yellow-400 rounded-full opacity-70 animate-pulse"></div>
+      <div className="absolute top-40 right-20 w-4 h-4 bg-pink-400 rounded-full opacity-60 animate-bounce"></div>
+      <div className="absolute bottom-32 left-20 w-8 h-8 bg-cyan-300 rounded-full opacity-50"></div>
+      <div className="absolute bottom-20 right-10 w-5 h-5 bg-purple-400 rounded-full opacity-80"></div>
       
       <div className="container mx-auto grid lg:grid-cols-2 gap-12 items-center relative z-10">
          <div className="text-center lg:text-left space-y-8 lg:space-y-10">
@@ -32,8 +25,7 @@ const Hero = () => {
             </h1>
             
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-relaxed tracking-wide mb-6">
-              <span className="block mb-2 lg:mb-4 tracking-wider">Únete a la primera 
-                <span className="bg-gradient-to-r from-orange-300 to-yellow-300 bg-clip-text text-transparent tracking-wide"> red social </span>
+              <span className="block mb-2 lg:mb-4 tracking-wider">Únete a la primera<span className="bg-gradient-to-r from-orange-300 to-yellow-300 bg-clip-text text-transparent tracking-wide"> red social </span>
               </span>
               
               <span className="block mt-2 lg:mt-4 tracking-wider">de transformación humana</span>
@@ -45,23 +37,12 @@ const Hero = () => {
             </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-            <button 
-              className="group relative w-full sm:w-[289px] max-w-[320px] h-[54px] bg-[#02D6D9] hover:bg-[#02D6D9]/90 transition-all duration-300 shadow-[0px_2px_5px_rgba(0,0,0,0.15)] hover:shadow-[0px_4px_8px_rgba(0,0,0,0.25)] rounded-[20px] overflow-hidden mx-auto sm:mx-0"
-              style={{
-                '--fondo-boton-principal': '#02D6D9'
-              } as React.CSSProperties}
-            >
-              <div className="absolute inset-0 flex items-center justify-center px-4">
-                <div className="flex items-center gap-2">
-                  <span className="text-white text-lg sm:text-xl font-bold font-nohemi leading-none">
-                    Empieza tu viaje
-                  </span>
-                  <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5 text-white transition-transform group-hover:translate-x-1" />
-                </div>
-              </div>
-              
-              {/* Efecto de brillo en hover */}
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+            <button className="bg-yellow-300 text-blue-900 text-lg px-8 py-3 rounded-lg font-bold hover:bg-yellow-400 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
+              Únete a la comunidad
+              <ArrowRight className="h-5 w-5" />
+            </button>
+            <button className="bg-white bg-opacity-20 text-white text-lg px-8 py-3 rounded-lg font-medium hover:bg-opacity-30 transition-colors border border-white border-opacity-30 w-full sm:w-auto">
+              Explorar contenido
             </button>
           </div>
 

@@ -31,56 +31,61 @@ const SoulBuddy = () => {
   ];
 
   return (
-    <section id="soul-buddy" className="py-12 sm:py-16 lg:py-20 px-4 bg-muted/30 relative overflow-hidden">
-      {/* Sistema de Partículas de Estrellas */}
-      <StarParticles density="light" color="cyan" />
+    <section id="soul-buddy" className="py-12 sm:py-16 lg:py-20 px-4 relative overflow-hidden">
+      {/* Fondo degradado azul-púrpura */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500 via-purple-600 to-teal-500"></div>
+      
+      {/* Elementos decorativos flotantes */}
+      <div className="absolute top-20 left-10 w-6 h-6 bg-yellow-400 rounded-full opacity-70 animate-pulse"></div>
+      <div className="absolute top-40 right-20 w-4 h-4 bg-pink-400 rounded-full opacity-60 animate-bounce"></div>
+      <div className="absolute bottom-32 left-20 w-8 h-8 bg-cyan-300 rounded-full opacity-50"></div>
+      <div className="absolute bottom-20 right-10 w-5 h-5 bg-purple-400 rounded-full opacity-80"></div>
       
       <div className="container mx-auto relative z-10">
         <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 px-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 px-4 text-white">
             ¿Quieres ser parte del equipo de Soul Buddies?
           </h2>
-          <p className="text-lg sm:text-xl text-muted-foreground mb-6 px-4">
+          <p className="text-lg sm:text-xl text-yellow-300 mb-6 px-4 font-medium">
             Comparte tu talento y acompaña a otros en su camino de transformación.
           </p>
         </div>
 
         <div className="max-w-4xl mx-auto">
-          <Card className="shadow-card border-0">
-            <CardContent className="p-4 sm:p-6 lg:p-8">
+          <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-4 sm:p-6 lg:p-8 shadow-lg hover:shadow-xl transition-all duration-300">
               <div className="mb-8">
-                <p className="text-lg leading-relaxed mb-6">
+                <p className="text-lg leading-relaxed mb-6 text-white">
                   En Human Souls creemos que el conocimiento se multiplica cuando se comparte.
                 </p>
-                <p className="text-lg leading-relaxed mb-6">
-                  Ser Soul Buddy no es solo dar un curso: es <strong>jugar, crear, acompañar y transformar</strong> junto a una comunidad que vibra contigo.
+                <p className="text-lg leading-relaxed mb-6 text-white">
+                  Ser Soul Buddy no es solo dar un curso: es <strong className="text-yellow-300">jugar, crear, acompañar y transformar</strong> junto a una comunidad que vibra contigo.
                 </p>
-                <p className="text-lg leading-relaxed mb-6">
-                  Aquí vas a <strong>conectar con personas de todo el mundo</strong>, a compartir tu esencia y a convertir tus talentos en experiencias que inspiran.
+                <p className="text-lg leading-relaxed mb-6 text-white">
+                  Aquí vas a <strong className="text-yellow-300">conectar con personas de todo el mundo</strong>, a compartir tu esencia y a convertir tus talentos en experiencias que inspiran.
                 </p>
-                <p className="text-lg leading-relaxed mb-8">
+                <p className="text-lg leading-relaxed mb-8 text-white">
                   Tu voz, tus ideas y tu forma única de enseñar pueden abrir caminos y despertar sonrisas. 💡🌍
                 </p>
-                <p className="text-lg font-semibold text-center">
+                <p className="text-lg font-semibold text-center text-yellow-300">
                   Juntos, hacemos que aprender sea una aventura divertida, humana y transformadora.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-8">
                 <div>
-                  <h3 className="font-bold text-xl mb-4">Beneficios de ser Soul Buddy</h3>
+                  <h3 className="font-bold text-xl mb-4 text-white">Beneficios de ser Soul Buddy</h3>
                   <ul className="space-y-3">
                     {benefits.map((benefit, index) => (
                       <li key={index} className="flex items-start gap-3">
-                        <benefit.icon className="h-5 w-5 text-primary mt-0.5" />
-                        <span className="text-sm">{benefit.text}</span>
+                        <benefit.icon className="h-5 w-5 text-yellow-300 mt-0.5" />
+                        <span className="text-sm text-white">{benefit.text}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
                 <div className="space-y-4">
-                  <h3 className="font-bold text-xl mb-4">Formulario de Postulación</h3>
+                  <h3 className="font-bold text-xl mb-4 text-white">Formulario de Postulación</h3>
                   <div className="space-y-4">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
@@ -119,8 +124,7 @@ const SoulBuddy = () => {
                   </div>
                 </div>
               </div>
-            </CardContent>
-          </Card>
+          </div>
         </div>
       </div>
     </section>

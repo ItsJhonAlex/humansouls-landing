@@ -38,21 +38,27 @@ const LearningCapsules = () => {
   return (
     <motion.section 
       id="learning-capsules" 
-      className="py-12 sm:py-16 lg:py-20 px-4 relative overflow-hidden bg-white z-10"
+      className="pt-12 sm:pt-16 lg:pt-20 pb-0 px-4 relative overflow-hidden z-10"
       style={{ y: smoothCapsulesY }}
     >
-      {/* Sistema de Partículas de Estrellas */}
-      <StarParticles density="light" color="cyan" />
+      {/* Fondo degradado azul-púrpura */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500 via-purple-600 to-teal-500"></div>
       
-      <div className="container mx-auto relative z-10 mt-10">
+      {/* Elementos decorativos flotantes */}
+      <div className="absolute top-20 left-10 w-6 h-6 bg-yellow-400 rounded-full opacity-70 animate-pulse"></div>
+      <div className="absolute top-40 right-20 w-4 h-4 bg-pink-400 rounded-full opacity-60 animate-bounce"></div>
+      <div className="absolute bottom-32 left-20 w-8 h-8 bg-cyan-300 rounded-full opacity-50"></div>
+      <div className="absolute bottom-20 right-10 w-5 h-5 bg-purple-400 rounded-full opacity-80"></div>
+      
+      <div className="container mx-auto relative z-10">
         <div className="text-center mb-12 sm:mb-16">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 px-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 px-4 text-white">
             Cápsulas de Aprendizaje
           </h2>
-          <p className="text-lg sm:text-xl text-muted-foreground mb-4 px-4">
+          <p className="text-lg sm:text-xl text-yellow-300 mb-4 px-4 font-medium">
             Crece, conéctate e inspira
           </p>
-          <p className="text-base sm:text-lg max-w-4xl mx-auto leading-relaxed px-4">
+          <p className="text-base sm:text-lg max-w-4xl mx-auto leading-relaxed px-4 text-white opacity-90">
             Pequeños espacios de formación y conexión que transforman tu forma de aprender, compartir y vivir. 
             Experiencias breves, creativas y dinámicas que puedes disfrutar estés donde estés.
           </p>
@@ -167,27 +173,27 @@ const LearningCapsules = () => {
                 30-45 minutos • 100% online y en vivo
               </Badge>
               
-              <p className="text-lg leading-relaxed">
+              <p className="text-lg leading-relaxed text-white opacity-90">
                 Las Cápsulas de Aprendizaje son encuentros interactivos, diseñados para que adquieras nuevas herramientas 
                 y amplíes tu visión en pocos minutos, con un enfoque integral que une lo profesional, lo creativo y lo humano.
               </p>
               
               <ul className="space-y-3">
                 <li className="flex items-center gap-3">
-                  <Zap className="h-5 w-5 text-primary" />
-                  <span>Aprende en poco tiempo, sin saturarte</span>
+                  <Zap className="h-5 w-5 text-yellow-300" />
+                  <span className="text-white">Aprende en poco tiempo, sin saturarte</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Users className="h-5 w-5 text-primary" />
-                  <span>Conéctate con personas que comparten tus intereses</span>
+                  <Users className="h-5 w-5 text-yellow-300" />
+                  <span className="text-white">Conéctate con personas que comparten tus intereses</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Globe className="h-5 w-5 text-primary" />
-                  <span>Accede a perspectivas globales</span>
+                  <Globe className="h-5 w-5 text-yellow-300" />
+                  <span className="text-white">Accede a perspectivas globales</span>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Target className="h-5 w-5 text-primary" />
-                  <span>Aplica lo aprendido de forma inmediata</span>
+                  <Target className="h-5 w-5 text-yellow-300" />
+                  <span className="text-white">Aplica lo aprendido de forma inmediata</span>
                 </li>
               </ul>
             </div>
@@ -199,45 +205,37 @@ const LearningCapsules = () => {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-52">
-          <Card className="shadow-card hover:shadow-glow transition-all duration-300 border-0">
-            <CardContent className="p-6 text-center">
-              <Palette className="h-12 w-12 text-secondary mx-auto mb-4" />
-              <h3 className="font-semibold mb-2">Cápsulas Creativas</h3>
-              <p className="text-sm text-muted-foreground">
-                Despierta tu imaginación y potencia tu capacidad de innovar
-              </p>
-            </CardContent>
-          </Card>
+          <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+            <Palette className="h-12 w-12 text-yellow-300 mx-auto mb-4" />
+            <h3 className="font-semibold mb-2 text-white">Cápsulas Creativas</h3>
+            <p className="text-sm text-white opacity-80">
+              Despierta tu imaginación y potencia tu capacidad de innovar
+            </p>
+          </div>
           
-          <Card className="shadow-card hover:shadow-glow transition-all duration-300 border-0">
-            <CardContent className="p-6 text-center">
-              <Zap className="h-12 w-12 text-accent mx-auto mb-4" />
-              <h3 className="font-semibold mb-2">Cápsulas de Impacto</h3>
-              <p className="text-sm text-muted-foreground">
-                Proyectos colaborativos para generar cambios reales
-              </p>
-            </CardContent>
-          </Card>
+          <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+            <Zap className="h-12 w-12 text-yellow-300 mx-auto mb-4" />
+            <h3 className="font-semibold mb-2 text-white">Cápsulas de Impacto</h3>
+            <p className="text-sm text-white opacity-80">
+              Proyectos colaborativos para generar cambios reales
+            </p>
+          </div>
           
-          <Card className="shadow-card hover:shadow-glow transition-all duration-300 border-0">
-            <CardContent className="p-6 text-center">
-              <Heart className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h3 className="font-semibold mb-2">Cápsulas Vitales</h3>
-              <p className="text-sm text-muted-foreground">
-                Fortalece tu bienestar físico, mental y emocional
-              </p>
-            </CardContent>
-          </Card>
+          <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+            <Heart className="h-12 w-12 text-yellow-300 mx-auto mb-4" />
+            <h3 className="font-semibold mb-2 text-white">Cápsulas Vitales</h3>
+            <p className="text-sm text-white opacity-80">
+              Fortalece tu bienestar físico, mental y emocional
+            </p>
+          </div>
           
-          <Card className="shadow-card hover:shadow-glow transition-all duration-300 border-0">
-            <CardContent className="p-6 text-center">
-              <Users className="h-12 w-12 text-secondary mx-auto mb-4" />
-              <h3 className="font-semibold mb-2">Cápsulas de Conexión</h3>
-              <p className="text-sm text-muted-foreground">
-                Construye vínculos auténticos que trasciendan fronteras
-              </p>
-            </CardContent>
-          </Card>
+          <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+            <Users className="h-12 w-12 text-yellow-300 mx-auto mb-4" />
+            <h3 className="font-semibold mb-2 text-white">Cápsulas de Conexión</h3>
+            <p className="text-sm text-white opacity-80">
+              Construye vínculos auténticos que trasciendan fronteras
+            </p>
+          </div>
         </div>
       </div>
     </motion.section>

@@ -4,28 +4,33 @@ import { StarParticles } from "@/components/ui/star-particles";
 
 const CTA = () => {
   return (
-    <section id="cta" className="py-12 sm:py-16 lg:py-20 px-4 gradient-primary relative overflow-hidden">
-      {/* Sistema de Partículas de Estrellas */}
-      <StarParticles density="normal" color="white" />
+    <section className="py-12 sm:py-16 lg:py-20 px-4 relative overflow-hidden">
+      {/* Fondo degradado azul-púrpura */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500 via-purple-600 to-teal-500"></div>
+      
+      {/* Elementos decorativos flotantes */}
+      <div className="absolute top-20 left-10 w-6 h-6 bg-yellow-400 rounded-full opacity-70 animate-pulse"></div>
+      <div className="absolute top-40 right-20 w-4 h-4 bg-pink-400 rounded-full opacity-60 animate-bounce"></div>
+      <div className="absolute bottom-32 left-20 w-8 h-8 bg-cyan-300 rounded-full opacity-50"></div>
+      <div className="absolute bottom-20 right-10 w-5 h-5 bg-purple-400 rounded-full opacity-80"></div>
       
       <div className="container mx-auto text-center relative z-10">
-        <div className="max-w-3xl mx-auto space-y-6 sm:space-y-8">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white px-4">
-            Empieza tu viaje hoy
+        <div className="text-center">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 text-white">
+            ¿Listo para transformar tu vida?
           </h2>
-          <p className="text-lg sm:text-xl text-white/90 px-4">
-            No te quedes fuera de la primera red social de transformación humana. 
-            Conecta, aprende y convierte tu propósito en acción junto a una comunidad global.
+          <p className="text-lg sm:text-xl text-yellow-300 mb-8 max-w-2xl mx-auto font-medium">
+            Únete a nuestra comunidad y comienza tu viaje de crecimiento personal hoy mismo.
           </p>
-          <div className="px-4">
-            <Button variant="hero" size="lg" className="bg-white text-primary hover:bg-white/90 w-full sm:w-auto">
-              Únete ahora
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button className="bg-yellow-300 text-blue-900 text-lg px-8 py-3 rounded-lg font-bold hover:bg-yellow-400 transition-colors flex items-center justify-center gap-2">
+              Comenzar Ahora
+              <ArrowRight className="h-5 w-5" />
+            </button>
+            <button className="bg-white bg-opacity-20 text-white text-lg px-8 py-3 rounded-lg font-medium hover:bg-opacity-30 transition-colors border border-white border-opacity-30">
+              Explorar Contenido
+            </button>
           </div>
-          <p className="text-white/70 text-sm px-4">
-            Ya somos una comunidad global en crecimiento
-          </p>
         </div>
       </div>
     </section>
